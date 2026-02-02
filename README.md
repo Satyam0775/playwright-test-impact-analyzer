@@ -39,23 +39,34 @@ the impacted tests along with their file paths and type of impact.
 
 ```bash
 pip install -r requirements.txt
+
 Usage
 python impact_analyzer.py --commit <commit_sha> --repo <path_to_flash-tests>
+
 Example
 python impact_analyzer.py --commit 75cdcc5 --repo C:\Users\satya\Downloads\flash-tests
+
 Sample Output
 🧪 IMPACT SUMMARY
 ================
 [ADDED] safeBash tool execution to get commit SHA (tests/tool-execution/session.spec.ts)
+
 Supported Cases
+
 Test additions (+ test("..."))
+
 Test removals (- test("..."))
 
 Limitations
+
 Test body-only modifications are not detected
+
 Helper-based indirect impacts are not detected in this version
+
 These can be added as future enhancements by analyzing test bodies and helper imports.
 
 Notes
+
 The flash-tests repository is treated as input data and is not modified
+
 This tool focuses on direct structural changes in Playwright test files
